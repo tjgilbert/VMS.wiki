@@ -1,1 +1,1 @@
-[Using MOSFET as a Switch](http://www.electronics-tutorials.ws/transistor/tran_7.html)
+[Using MOSFET as a Switch](http://www.onsemi.com/pub_link/Collateral/AND9093-D.PDF)
